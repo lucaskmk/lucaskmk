@@ -16,6 +16,13 @@
 
 <p align="center"><img src="assets/divider-v2.svg" width="100%" alt="" /></p>
 
+<img src="assets/section-projects.svg" width="100%" alt="Projects" />
+
+- **[secret-window](https://github.com/lucaskmk/secret-window)**: lets Claude set up and test API keys on Windows without ever seeing them.
+- **[agent-checks](https://github.com/lucaskmk/agent-checks)**: five skills that check what coding agents usually guess, tested on Windows, Linux and macOS.
+- **[Secure e-commerce on AWS](https://github.com/lucaskmk/aws-ecommerce-security-hardening)**: group project with WAF, MFA jump server, SIEM and a 25-risk matrix traced to evidence.
+- **[SpecHDL](https://github.com/lucaskmk/SpecDrivenDesign-Generation-Verification_DigitalHardware)**: team project where AI writes RISC-V CPUs in VHDL from a specification and tests without AI judge them.
+
 <img src="assets/section-activity.svg" width="100%" alt="Activity" />
 
 <p align="center">
