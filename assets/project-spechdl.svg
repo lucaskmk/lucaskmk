@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="175" viewBox="0 0 440 175" role="img" aria-label="SpecHDL: AI writes RISC-V CPUs in VHDL and tests without AI judge them. The RV32I passed all 40 programs.">
+  <style>
+    .kick { font: 600 10px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #7a9cc6; letter-spacing: 1.1px; }
+    .title { font: 800 19px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #ffffff; letter-spacing: .3px; }
+    .desc { font: 400 13px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .tag { font: 600 11px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #7a9cc6; }
+    .mono { font: 600 11.5px Consolas, Menlo, monospace; }
+    .in { animation: in .5s ease-out both; }
+    .wave { stroke-dasharray: 100; animation: draw 1.6s ease-out .3s both; }
+    @keyframes in { from { opacity: 0 } to { opacity: 1 } }
+    @keyframes draw { from { stroke-dashoffset: 100 } to { stroke-dashoffset: 0 } }
+    @media (prefers-reduced-motion: reduce) { .in, .wave { animation: none } }
+  </style>
+  <rect x=".5" y=".5" width="439" height="174" rx="12" fill="#070a11" stroke="#1a2237"/>
+  <text x="25" y="32" class="kick">HARDWARE + AI · TEAM PROJECT</text>
+  <text x="25" y="56" class="title">SpecHDL</text>
+  <text x="25" y="79" class="desc">AI writes RISC-V CPUs in VHDL and</text>
+  <text x="25" y="97" class="desc">tests without AI judge them. The</text>
+  <text x="25" y="115" class="desc">RV32I passed all 40 programs.</text>
+  <rect x="25" y="134" width="43" height="21" rx="10.5" fill="#0f1524" stroke="#1a2237"/><text x="46.5" y="148.5" text-anchor="middle" class="tag">VHDL</text><rect x="75" y="134" width="56" height="21" rx="10.5" fill="#0f1524" stroke="#1a2237"/><text x="103" y="148.5" text-anchor="middle" class="tag">RISC-V</text><rect x="138" y="134" width="56" height="21" rx="10.5" fill="#0f1524" stroke="#1a2237"/><text x="166" y="148.5" text-anchor="middle" class="tag">Python</text>
+  <path d="M341 24v10M341 94v10M322 43h10M392 43h10" stroke="#2f4a78" stroke-width="3" stroke-linecap="round"/><path d="M355 24v10M355 94v10M322 57h10M392 57h10" stroke="#2f4a78" stroke-width="3" stroke-linecap="round"/><path d="M369 24v10M369 94v10M322 71h10M392 71h10" stroke="#2f4a78" stroke-width="3" stroke-linecap="round"/><path d="M383 24v10M383 94v10M322 85h10M392 85h10" stroke="#2f4a78" stroke-width="3" stroke-linecap="round"/><rect x="332" y="34" width="60" height="60" rx="7" fill="#0f1524" stroke="#5b7db1" stroke-width="1.5"/><path class="wave" d="M340 70h7v-12h9v12h9v-12h9v12h10" fill="none" stroke="#7a9cc6" stroke-width="2" stroke-linejoin="round"/>
+</svg>

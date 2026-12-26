@@ -18,10 +18,12 @@
 
 <img src="assets/section-projects.svg" width="100%" alt="Projects" />
 
-- **[secret-window](https://github.com/lucaskmk/secret-window)**: lets Claude set up and test API keys on Windows without ever seeing them.
-- **[agent-checks](https://github.com/lucaskmk/agent-checks)**: five skills that check what coding agents usually guess, tested on Windows, Linux and macOS.
-- **[Secure e-commerce on AWS](https://github.com/lucaskmk/aws-ecommerce-security-hardening)**: group project with WAF, MFA jump server, SIEM and a 25-risk matrix traced to evidence.
-- **[SpecHDL](https://github.com/lucaskmk/SpecDrivenDesign-Generation-Verification_DigitalHardware)**: team project where AI writes RISC-V CPUs in VHDL from a specification and tests without AI judge them.
+<p align="center">
+  <a href="https://github.com/lucaskmk/secret-window"><img width="410" src="assets/project-secret-window.svg" alt="secret-window: Lets Claude set up and test your API keys on Windows without ever seeing them." /></a>
+  <a href="https://github.com/lucaskmk/agent-checks"><img width="410" src="assets/project-agent-checks.svg" alt="agent-checks: Five skills that check what coding agents usually guess. Tested on Windows, Linux and macOS." /></a>
+  <a href="https://github.com/lucaskmk/aws-ecommerce-security-hardening"><img width="410" src="assets/project-aws-security.svg" alt="Secure e-commerce on AWS: A fictional store rebuilt with WAF, MFA jump server and SIEM. Extreme risks cut from 8 to 1." /></a>
+  <a href="https://github.com/lucaskmk/SpecDrivenDesign-Generation-Verification_DigitalHardware"><img width="410" src="assets/project-spechdl.svg" alt="SpecHDL: AI writes RISC-V CPUs in VHDL and tests without AI judge them. The RV32I passed all 40 programs." /></a>
+</p>
 
 <img src="assets/section-activity.svg" width="100%" alt="Activity" />
 
